@@ -1,10 +1,4 @@
-Yes 👍 I will now give you the **FULL README.md file properly formatted in Markdown**.
 
-You can copy everything below and paste it directly into your `README.md`.
-
----
-
-```markdown
 # Spring Boot RESTful API Assignment
 
 ## Student ID: 26138  
@@ -259,12 +253,4 @@ Screenshots are included in the `/screenshots` folder showing:
 
 ```
 
----
 
-You can paste this directly into `README.md`.
-
-If you want, I can now give you:
-- The perfect final commit message
-- The exact git commands to push the final version
-- Or help you structure the screenshots folder professionally 🚀
-```
